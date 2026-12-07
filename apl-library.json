@@ -2,7 +2,7 @@
   "name": "pyversity",
   "package": "pyversity",
   "version": "1.0.0",
-  "title": "مكتبة pyversity — مكتبة pyversity للغة APL للغة APL",
+  "title": "مكتبة pyversity للغة APL",
   "description": "مكتبة pyversity للغة APL. كلمات عربية للغة APL تلف حزمة pyversity.",
   "entry": "pyversity_funcs.py",
   "license": "PSF-2.0",
