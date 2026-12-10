@@ -1,20 +1,20 @@
 {
-  "name": "pyversity",
-  "package": "pyversity",
-  "version": "1.0.0",
-  "title": "مكتبة pyversity للغة APL",
-  "description": "مكتبة pyversity للغة APL. كلمات عربية للغة APL تلف حزمة pyversity.",
-  "entry": "pyversity_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyversity"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyversity"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyversity"
+ "name": "pyversity",
+ "package": "pyversity",
+ "version": "1.0.0",
+ "title": "مكتبة pyversity للغة APL",
+ "description": "تنويع نتائج البحث بأسماء عربية: الاستراتيجيات والنتائج.",
+ "entry": "pyversity_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyversity"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyversity"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyversity"
 }
